@@ -24,4 +24,4 @@ You can also build the page yourself and run it locally. Feel free to customize 
 Issues and pull requests are welcome!
 
 ## Acknowledgments
-All credit for the original design goes to Rockstar
+All credit for the original design goes to Rockstar. The MIT license covers the code only: the sounds, backgrounds and menu design belong to Rockstar Games, and the fonts to their respective owners.
